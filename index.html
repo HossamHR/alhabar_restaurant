@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html class="dark" lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO Meta Tags -->
+    <title>ALHABBAR Restaurant - Premium Seafood Experience in Kuwait</title>
+    <meta name="description"
+        content="Experience Kuwait's finest seafood dining at ALHABBAR. Fresh daily catches, luxury ambiance, and exceptional service in the heart of Kuwait City." />
+    <meta name="keywords"
+        content="seafood restaurant Kuwait, ALHABBAR, luxury dining Kuwait, fresh seafood, Kuwait City restaurants" />
+    <meta name="author" content="ALHABBAR Restaurant" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://alhabbar.com/" />
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="ALHABBAR Restaurant - Premium Seafood Experience" />
+    <meta property="og:description"
+        content="Experience Kuwait's finest seafood dining at ALHABBAR. Fresh daily catches, luxury ambiance, and exceptional service." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://alhabbar.com/" />
+    <meta property="og:image" content="https://alhabbar.com/assets/images/og-image.jpg" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ar_KW" />
+    <meta property="og:site_name" content="ALHABBAR Restaurant" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ALHABBAR Restaurant - Premium Seafood Experience" />
+    <meta name="twitter:description" content="Experience Kuwait's finest seafood dining at ALHABBAR." />
+    <meta name="twitter:image" content="https://alhabbar.com/assets/images/twitter-card.jpg" />
+
+    <!-- Preconnect to external resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.tailwindcss.com" />
+
+    <!-- Fonts with display=swap for performance -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800&family=Noto+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <!-- Tailwind Configuration -->
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1258e2",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                    backdropBlur: {
+                        'xs': '2px',
+                    }
+                },
+            },
+        }
+    </script>
+
+    <!-- Custom Styles -->
+    <style>
+        /* Smooth transitions for language switching */
+        html.language-transitioning * {
+            transition: all 0.3s ease;
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #101622;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #282e39;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #1258e2;
+        }
+
+        /* Glass morphism effects */
+        .glass-panel {
+            background: rgba(16, 22, 34, 0.4);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .glass-btn-secondary {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(4px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .glass-btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: rgba(255, 255, 255, 0.3);
+        }
+
+        .text-gradient {
+            background: linear-gradient(135deg, #ffffff 0%, #a5b4fc 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Active navigation link */
+        nav a.active {
+            color: white;
+            position: relative;
+        }
+
+        nav a.active::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: #1258e2;
+        }
+
+        /* Mobile menu styles */
+        [data-mobile-menu] {
+            display: none;
+        }
+
+        [data-mobile-menu].open {
+            display: flex;
+        }
+
+        /* Header scroll effect */
+        header.scrolled {
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "ALHABBAR Restaurant",
+        "image": "https://alhabbar.com/assets/images/restaurant.jpg",
+        "description": "Premium seafood restaurant in Kuwait City offering fresh daily catches and luxury dining experience.",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Gulf Road",
+            "addressLocality": "Kuwait City",
+            "addressCountry": "KW"
+        },
+        "telephone": "+965-1234-5678",
+        "email": "info@alhabbar.com",
+        "servesCuisine": "Seafood",
+        "priceRange": "$$$",
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            "opens": "12:00",
+            "closes": "23:00"
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "5",
+            "reviewCount": "150"
+        }
+    }
+    </script>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark font-body text-slate-900 dark:text-white antialiased selection:bg-primary selection:text-white">
+    <!-- Skip to main content (Accessibility) -->
+    <a href="#main-content" data-skip-to-main
+        class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-primary focus:text-white focus:rounded">
+        Skip to main content
+    </a>
+
+    <div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+        <!-- Navigation -->
+        <div class="fixed top-0 left-0 w-full z-50 px-4 py-4 md:px-10 md:py-6">
+            <header
+                class="glass-panel mx-auto max-w-[1280px] rounded-full flex items-center justify-between px-6 py-3 shadow-lg">
+                <!-- Logo -->
+                <div class="flex items-center gap-3">
+                    <a href="index.html" class="flex items-center gap-3" aria-label="ALHABBAR Restaurant Home">
+                        <div
+                            class="size-8 rounded-full bg-primary flex items-center justify-center text-white shadow-[0_0_15px_rgba(18,88,226,0.5)]">
+                            <span class="material-symbols-outlined text-[20px]">sailing</span>
+                        </div>
+                        <h2 class="font-display text-white text-xl font-bold tracking-tight">ALHABBAR</h2>
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex flex-1 justify-center gap-8" aria-label="Main navigation">
+                    <a class="text-slate-300 hover:text-white text-sm font-medium transition-colors" href="index.html"
+                        data-i18n="nav.home">Home</a>
+                    <a class="text-slate-300 hover:text-white text-sm font-medium transition-colors" href="about.html"
+                        data-i18n="nav.about">About Us</a>
+                    <a class="text-slate-300 hover:text-white text-sm font-medium transition-colors" href="menu.html"
+                        data-i18n="nav.menu">Menu</a>
+                    <a class="text-slate-300 hover:text-white text-sm font-medium transition-colors" href="gallery.html"
+                        data-i18n="nav.gallery">Gallery</a>
+                    <a class="text-slate-300 hover:text-white text-sm font-medium transition-colors" href="booking.html"
+                        data-i18n="nav.booking">Reservations</a>
+                    <a class="text-slate-300 hover:text-white text-sm font-medium transition-colors" href="contact.html"
+                        data-i18n="nav.contact">Contact</a>
+                </nav>
+
+                <!-- Actions -->
+                <div class="flex items-center gap-4">
+                    <button
+                        class="glass-btn-secondary hidden sm:flex items-center justify-center rounded-full h-9 px-4 text-white text-xs font-bold tracking-wider"
+                        data-language-switcher aria-label="Switch language">
+                        EN
+                    </button>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button class="md:hidden text-white" data-mobile-menu-toggle aria-label="Toggle menu"
+                        aria-expanded="false">
+                        <span class="material-symbols-outlined">menu</span>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Mobile Menu -->
+            <div class="md:hidden mt-4 mx-auto max-w-[1280px]" data-mobile-menu>
+                <nav class="glass-panel rounded-2xl p-6 flex flex-col gap-4" aria-label="Mobile navigation">
+                    <a class="text-white hover:text-primary text-base font-medium transition-colors py-2"
+                        href="index.html" data-i18n="nav.home">Home</a>
+                    <a class="text-white hover:text-primary text-base font-medium transition-colors py-2"
+                        href="about.html" data-i18n="nav.about">About Us</a>
+                    <a class="text-white hover:text-primary text-base font-medium transition-colors py-2"
+                        href="menu.html" data-i18n="nav.menu">Menu</a>
+                    <a class="text-white hover:text-primary text-base font-medium transition-colors py-2"
+                        href="gallery.html" data-i18n="nav.gallery">Gallery</a>
+                    <a class="text-white hover:text-primary text-base font-medium transition-colors py-2"
+                        href="booking.html" data-i18n="nav.booking">Reservations</a>
+                    <a class="text-white hover:text-primary text-base font-medium transition-colors py-2"
+                        href="contact.html" data-i18n="nav.contact">Contact</a>
+                </nav>
+            </div>
+        </div>
+
+        <!-- Hero Section -->
+        <main id="main-content"
+            class="relative flex h-screen min-h-[700px] w-full flex-col justify-center overflow-hidden">
+            <!-- Background Image with Overlay -->
+            <div class="absolute inset-0 z-0">
+                <div
+                    class="absolute inset-0 bg-gradient-to-b from-background-dark/30 via-transparent to-background-dark z-10">
+                </div>
+                <div class="absolute inset-0 bg-black/40 z-10"></div>
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdhcglsdnd7w1sZnNckbhQi5jv2yMdepwZZix1PqvmU95Ef6ozT7QvgpnA6Eo3ZSS0Epi5DYgmgMTSPVLFL27NkOjSwPhC5SLuhVTsvLQT3jrMiNFdApL59iWj4z54FkvL6froMDpj6D8LC_ov1kGiBaqc6OK4AEBuVHkkU5Buep8803B-0UOXEINxs_kMuK_kXu6ORn7rsQVDnfaMwZ6Gb4mB0s2GGt3UOAHiaI9YXLh_GFWNdsA5cORfuqLwMPQs9lDn8Lpcxzw"
+                    alt="Close up of fresh lobster tails and ice on a dark platter"
+                    class="h-full w-full object-cover transition-transform duration-[20s] hover:scale-105"
+                    loading="eager" />
+            </div>
+
+            <!-- Content Container -->
+            <div
+                class="relative z-20 mx-auto flex w-full max-w-[1280px] flex-col items-center justify-center px-6 text-center md:items-start md:text-left md:rtl:text-right pt-20">
+                <!-- Badge -->
+                <div
+                    class="glass-panel mb-8 inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-medium text-white backdrop-blur-md">
+                    <span class="material-symbols-outlined text-primary text-[16px]">star</span>
+                    <span data-i18n="home.badge">Rated #1 Seafood in Kuwait City</span>
+                </div>
+
+                <!-- Headlines -->
+                <div class="flex flex-col gap-2 max-w-4xl">
+                    <h1
+                        class="font-display text-5xl font-black leading-[1.1] tracking-tight text-white sm:text-7xl lg:text-8xl drop-shadow-2xl">
+                        <span data-i18n="home.heroTitle">FRESH SEAFOOD</span> <br />
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-300"
+                            data-i18n="home.heroSubtitle">EXPERIENCE</span>
+                    </h1>
+                    <p class="mt-6 max-w-lg text-base text-slate-300 md:text-lg font-light leading-relaxed"
+                        data-i18n="home.heroDescription">
+                        Taste the ocean's finest at Alhabbar. A luxury dining destination where modern culinary art
+                        meets the freshest catches of the day.
+                    </p>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="mt-10 flex flex-wrap gap-4 justify-center md:justify-start">
+                    <a href="booking.html"
+                        class="group relative flex h-12 min-w-[160px] items-center justify-center gap-2 overflow-hidden rounded-lg bg-primary px-6 text-sm font-bold text-white shadow-[0_0_20px_rgba(18,88,226,0.4)] transition-all hover:bg-blue-600 hover:shadow-[0_0_30px_rgba(18,88,226,0.6)] hover:-translate-y-0.5">
+                        <span data-i18n="common.bookTable">Book a Table</span>
+                        <span
+                            class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform rtl:rotate-180">calendar_month</span>
+                    </a>
+                    <a href="menu.html"
+                        class="group glass-btn-secondary flex h-12 min-w-[160px] items-center justify-center gap-2 rounded-lg px-6 text-sm font-bold text-white transition-all hover:-translate-y-0.5">
+                        <span data-i18n="common.viewBuffetMenu">View Buffet Menu</span>
+                        <span
+                            class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform rtl:group-hover:-translate-x-1">restaurant_menu</span>
+                    </a>
+                </div>
+
+                <!-- Info Section (Hours & Location) -->
+                <div
+                    class="mt-10 flex flex-col sm:flex-row gap-8 text-left rtl:text-right border-t border-white/10 pt-8 w-full md:w-auto">
+                    <!-- Hours -->
+                    <div class="flex items-center gap-4 group">
+                        <div
+                            class="size-12 rounded-full bg-white/10 backdrop-blur-sm border border-white/15 flex items-center justify-center shrink-0 group-hover:border-white/30 transition-colors">
+                            <span class="material-symbols-outlined text-blue-500 text-2xl">schedule</span>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="text-xs uppercase tracking-wider text-slate-400 font-display font-medium"
+                                data-i18n="home.hoursLabel">Opening Hours</span>
+                            <span class="text-white text-lg font-bold" data-i18n="home.hoursValue">Open Today 12:00 PM -
+                                11:00 PM</span>
+                        </div>
+                    </div>
+                    <!-- Location -->
+                    <div class="flex items-center gap-4 group">
+                        <div
+                            class="size-12 rounded-full bg-white/10 backdrop-blur-sm border border-white/15 flex items-center justify-center shrink-0 group-hover:border-white/30 transition-colors">
+                            <span class="material-symbols-outlined text-blue-500 text-2xl">location_on</span>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="text-xs uppercase tracking-wider text-slate-400 font-display font-medium"
+                                data-i18n="home.locationLabel">Location</span>
+                            <span class="text-white text-lg font-bold" data-i18n="home.locationValue">Al Seif Street,
+                                Kuwait</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div
+                class="absolute bottom-8 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center gap-2 animate-bounce cursor-pointer opacity-70 hover:opacity-100 transition-opacity">
+                <span class="text-[10px] uppercase tracking-[0.2em] text-white font-display"
+                    data-i18n="home.scroll">Scroll</span>
+                <div class="h-10 w-6 rounded-full border border-white/30 p-1 flex justify-center">
+                    <div class="h-2 w-1 rounded-full bg-white"></div>
+                </div>
+            </div>
+
+            <!-- Floating Decoration Elements -->
+            <div class="absolute right-10 rtl:right-auto rtl:left-10 bottom-20 z-10 hidden lg:block">
+                <div class="glass-panel w-64 p-4 rounded-xl flex items-center gap-4">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuARrueFor3LMq7rf8eNs-eF_m_FjwapGLewlwwhUs2JNsyBEkFGqZppUi3C9VffzwwDSVZLB7WdmaSVjmtqdqr8D7S-ri5uZ_WZ3DlRoaNTofLQZFZ21Y_St76HU6YgpNQfIZ_NAPhbAUI6606XoXxmpbZpYxR8i9218WwL7u_dQasCvEGWC910RuYips3NBC0zOL66g2uQ2aL-73SEZyJnQs0_rgs4TufoGc9eoKw5uGxm0c716PjHag7OT5EhYCWEjSyVXHV98bA"
+                        alt="Small thumbnail of chef preparing dish" class="size-12 rounded-lg object-cover"
+                        loading="lazy" />
+                    <div>
+                        <p class="text-xs text-slate-400 font-display uppercase tracking-wider"
+                            data-i18n="home.chefSpecial">Chef's Special</p>
+                        <p class="text-sm text-white font-bold" data-i18n="home.grilledLobster">Grilled Lobster
+                            Thermidor</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-[#0b0e14] border-t border-white/5 py-12 md:py-16">
+            <div class="max-w-[960px] mx-auto px-6 flex flex-col gap-10">
+                <!-- Footer Brand -->
+                <div class="flex flex-col items-center gap-4">
+                    <div class="size-10 text-primary flex items-center justify-center">
+                        <span class="material-symbols-outlined text-4xl">sailing</span>
+                    </div>
+                    <h3 class="text-white text-2xl font-bold tracking-tight uppercase">ALHABBAR</h3>
+                    <p class="text-gray-500 text-sm max-w-md text-center" data-i18n="footer.tagline">
+                        Curating the ocean's finest treasures in the heart of Kuwait City since 2024.
+                    </p>
+                </div>
+
+                <!-- Links -->
+                <div class="flex flex-wrap items-center justify-center gap-y-4 gap-x-8">
+                    <a class="text-gray-400 hover:text-white text-sm font-medium transition-colors" href="index.html"
+                        data-i18n="nav.home">Home</a>
+                    <a class="text-gray-400 hover:text-white text-sm font-medium transition-colors" href="about.html"
+                        data-i18n="nav.about">About Us</a>
+                    <a class="text-gray-400 hover:text-white text-sm font-medium transition-colors" href="menu.html"
+                        data-i18n="nav.menu">Menu</a>
+                    <a class="text-gray-400 hover:text-white text-sm font-medium transition-colors" href="contact.html"
+                        data-i18n="nav.contact">Contact</a>
+                </div>
+
+                <!-- Social Icons -->
+                <div class="flex justify-center gap-6">
+                    <a class="text-gray-400 hover:text-primary transition-colors" href="#" aria-label="Instagram">
+                        <span class="material-symbols-outlined">photo_camera</span>
+                    </a>
+                    <a class="text-gray-400 hover:text-primary transition-colors" href="#" aria-label="Email">
+                        <span class="material-symbols-outlined">alternate_email</span>
+                    </a>
+                    <a class="text-gray-400 hover:text-primary transition-colors" href="#" aria-label="Website">
+                        <span class="material-symbols-outlined">public</span>
+                    </a>
+                </div>
+
+                <div class="border-t border-white/5 pt-8 text-center">
+                    <p class="text-gray-600 text-sm" data-i18n="footer.copyright">© 2026 ALHABBAR Restaurant. All rights
+                        reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="assets/js/translations.js"></script>
+    <script src="assets/js/language.js" defer></script>
+    <script src="assets/js/navigation.js" defer></script>
+    <script src="assets/js/common.js" defer></script>
+</body>
+
+</html>

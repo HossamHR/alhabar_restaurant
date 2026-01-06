@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html class="dark" lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO Meta Tags -->
+    <title>Book a Table - ALHABBAR Restaurant Kuwait</title>
+    <meta name="description"
+        content="Reserve your table at ALHABBAR Restaurant. Experience luxury seafood dining in Kuwait City. Book online for lunch or dinner." />
+    <meta name="keywords"
+        content="restaurant reservation Kuwait, book table ALHABBAR, seafood restaurant booking, Kuwait City dining reservation" />
+    <meta name="author" content="ALHABBAR Restaurant" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://alhabbar.com/booking.html" />
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Book a Table - ALHABBAR Restaurant Kuwait" />
+    <meta property="og:description"
+        content="Secure your spot for an unforgettable seafood dining experience at ALHABBAR." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://alhabbar.com/booking.html" />
+    <meta property="og:image" content="https://alhabbar.com/assets/images/booking-og.jpg" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ar_KW" />
+    <meta property="og:site_name" content="ALHABBAR Restaurant" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Book a Table - ALHABBAR Restaurant Kuwait" />
+    <meta name="twitter:description" content="Secure your spot for an unforgettable seafood dining experience." />
+    <meta name="twitter:image" content="https://alhabbar.com/assets/images/booking-twitter.jpg" />
+
+    <!-- Preconnect to external resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.tailwindcss.com" />
+
+    <!-- Fonts with display=swap for performance -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <!-- Tailwind Configuration -->
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1258e2",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+
+    <!-- Custom Styles -->
+    <style>
+        html.language-transitioning * {
+            transition: all 0.3s ease;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #101622;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #282e39;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #1258e2;
+        }
+
+        .glass-panel {
+            background: rgba(16, 22, 34, 0.65);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        .input-glass {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+            color: #fff;
+        }
+
+        .input-glass:focus {
+            background: rgba(255, 255, 255, 0.07);
+            border-color: #1258e2;
+            box-shadow: 0 0 15px rgba(18, 88, 226, 0.2);
+            outline: none;
+        }
+
+        nav a.active {
+            color: white;
+            position: relative;
+        }
+
+        nav a.active::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: #1258e2;
+        }
+
+        [data-mobile-menu] {
+            display: none;
+        }
+
+        [data-mobile-menu].open {
+            display: flex;
+        }
+
+        header.scrolled {
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Date input icon override for dark theme */
+        ::-webkit-calendar-picker-indicator {
+            filter: invert(1);
+            opacity: 0.5;
+            cursor: pointer;
+        }
+    </style>
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ReserveAction",
+        "target": "https://alhabbar.com/booking.html",
+        "result": {
+            "@type": "FoodEstablishmentReservation",
+            "provider": {
+                "@type": "Restaurant",
+                "name": "ALHABBAR Restaurant",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Kuwait City",
+                    "addressCountry": "KW"
+                }
+            }
+        }
+    }
+    </script>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark font-body text-slate-900 dark:text-white antialiased selection:bg-primary selection:text-white">
+    <!-- Skip to main content -->
+    <a href="#main-content" data-skip-to-main
+        class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-primary focus:text-white focus:rounded">
+        Skip to main content
+    </a>
+
+    <div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+        <!-- Navigation -->
+        <div class="fixed top-0 left-0 w-full z-50 px-4 py-4 md:px-10 md:py-6">
+            <header
+                class="glass-panel mx-auto max-w-[1280px] rounded-full flex items-center justify-between px-6 py-3 shadow-lg"
+                style="background: rgba(16, 22, 34, 0.4);">
+                <div class="flex items-center gap-3">
+                    <a href="index.html" class="flex items-center gap-3" aria-label="ALHABBAR Restaurant Home">
+                        <div
+                            class="size-8 rounded-full bg-primary flex items-center justify-center text-white shadow-[0_0_15px_rgba(18,88,226,0.5)]">
+                            <span class="material-symbols-outlined text-[20px]">sailing</span>
+                        </div>
+                        <h2 class="font-display text-white text-xl font-bold tracking-tight">ALHABBAR</h2>
+                    </a>
+                </div>
+
+                <nav class="hidden md:flex flex-1 justify-center gap-8" aria-label="Main navigation">
+                    <a class="text-slate-300 hover:text-white text-sm font-medium transition-colors" href="index.html"
+                        data-i18n="nav.home">Home</a>
+                    <a class="text-slate-300 hover:text-white text-sm font-medium transition-colors" href="about.html"
+                        data-i18n="nav.about">About Us</a>
+                    <a class="text-slate-300 hover:text-white text-sm font-medium transition-colors" href="menu.html"
+                        data-i18n="nav.menu">Menu</a>
+                    <a class="text-slate-300 hover:text-white text-sm font-medium transition-colors" href="gallery.html"
+                        data-i18n="nav.gallery">Gallery</a>
+                    <a class="text-slate-300 hover:text-white text-sm font-medium transition-colors" href="booking.html"
+                        data-i18n="nav.booking">Reservations</a>
+                    <a class="text-slate-300 hover:text-white text-sm font-medium transition-colors" href="contact.html"
+                        data-i18n="nav.contact">Contact</a>
+                </nav>
+
+                <div class="flex items-center gap-4">
+                    <button
+                        class="glass-btn-secondary hidden sm:flex items-center justify-center rounded-full h-9 px-4 text-white text-xs font-bold tracking-wider"
+                        style="background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1);"
+                        data-language-switcher aria-label="Switch language">
+                        EN
+                    </button>
+
+                    <button class="md:hidden text-white" data-mobile-menu-toggle aria-label="Toggle menu"
+                        aria-expanded="false">
+                        <span class="material-symbols-outlined">menu</span>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Mobile Menu -->
+            <div class="md:hidden mt-4 mx-auto max-w-[1280px]" data-mobile-menu>
+                <nav class="glass-panel rounded-2xl p-6 flex flex-col gap-4" aria-label="Mobile navigation">
+                    <a class="text-white hover:text-primary text-base font-medium transition-colors py-2"
+                        href="index.html" data-i18n="nav.home">Home</a>
+                    <a class="text-white hover:text-primary text-base font-medium transition-colors py-2"
+                        href="about.html" data-i18n="nav.about">About Us</a>
+                    <a class="text-white hover:text-primary text-base font-medium transition-colors py-2"
+                        href="menu.html" data-i18n="nav.menu">Menu</a>
+                    <a class="text-white hover:text-primary text-base font-medium transition-colors py-2"
+                        href="gallery.html" data-i18n="nav.gallery">Gallery</a>
+                    <a class="text-white hover:text-primary text-base font-medium transition-colors py-2"
+                        href="booking.html" data-i18n="nav.booking">Reservations</a>
+                    <a class="text-white hover:text-primary text-base font-medium transition-colors py-2"
+                        href="contact.html" data-i18n="nav.contact">Contact</a>
+                </nav>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <main id="main-content"
+            class="relative z-10 flex-grow flex items-center justify-center p-4 lg:p-8 pt-24 min-h-screen">
+            <!-- Background Image -->
+            <div class="fixed inset-0 z-0 w-full h-full">
+                <img alt="Dark moody underwater scene with light refraction through deep blue water"
+                    class="w-full h-full object-cover opacity-60"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuClCvSfidr7BYrWlADQ3pd-myysB9FJ-GLajU1kCvVzxW_OGc_VmhsTfckBw6r7eseIX1bIdZclTCnfv-ntqx4vps7ebRfuJw9_vZwtp-VBrPeXoIeFh3Fg7GKtg9yZxavjTGKvMuDNVTfkMBP3qJUN6XrrduXifHGtlujvr05ndCYtB7vpDThqmQGm2ZlfVTb6BOPgLq1XsyoKYPTkxufBG697Iw6KJcgk_-0HXFsozaK6apB-x9K2vKl6F02VO7pLU8Welg5z7jc" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0B0E14] via-[#0B0E14]/70 to-[#0B0E14]/30"></div>
+            </div>
+
+            <div class="relative z-10 w-full max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Text Content -->
+                <div class="lg:col-span-5 flex flex-col gap-6 text-center lg:text-left pt-10 lg:pt-0">
+                    <div
+                        class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold tracking-wider uppercase w-fit mx-auto lg:mx-0">
+                        <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                        <span data-i18n="booking.location">Kuwait City</span>
+                    </div>
+                    <h1 class="text-5xl lg:text-7xl font-bold leading-tight tracking-tight">
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-white to-white/60"
+                            data-i18n="booking.titlePart1">TASTE THE</span><br />
+                        <span class="text-primary drop-shadow-[0_0_15px_rgba(18,88,226,0.5)]"
+                            data-i18n="booking.titlePart2">DEEP BLUE</span>
+                    </h1>
+                    <p class="text-lg text-gray-400 max-w-md mx-auto lg:mx-0 font-light leading-relaxed"
+                        data-i18n="booking.description">
+                        Experience world-class seafood dining at Kuwait's premier destination. Immerse yourself in
+                        flavors harvested from the depths of the ocean.
+                    </p>
+                    <div class="hidden lg:flex gap-6 mt-8">
+                        <div class="flex flex-col gap-1">
+                            <span class="text-2xl font-bold text-white">4.9</span>
+                            <span class="text-xs text-gray-500 uppercase tracking-widest"
+                                data-i18n="booking.rating">Google Rating</span>
+                        </div>
+                        <div class="w-px h-10 bg-white/10"></div>
+                        <div class="flex flex-col gap-1">
+                            <span class="text-2xl font-bold text-white">20+</span>
+                            <span class="text-xs text-gray-500 uppercase tracking-widest"
+                                data-i18n="booking.experience">Years of Excellence</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Booking Form -->
+                <div class="lg:col-span-7 w-full">
+                    <div
+                        class="glass-panel rounded-3xl p-6 md:p-8 lg:p-10 w-full max-w-2xl mx-auto lg:ml-auto relative overflow-hidden group">
+                        <div
+                            class="absolute -top-20 -right-20 w-64 h-64 bg-primary/20 rounded-full blur-[80px] group-hover:bg-primary/30 transition-all duration-1000">
+                        </div>
+                        <div class="relative z-10">
+                            <div class="flex justify-between items-end mb-8">
+                                <div>
+                                    <h2 class="text-2xl font-bold text-white mb-1" data-i18n="booking.formTitle">Reserve
+                                        a Table</h2>
+                                    <p class="text-sm text-gray-400" data-i18n="booking.formSubtitle">Secure your spot
+                                        for an unforgettable evening.</p>
+                                </div>
+                                <div class="hidden sm:block">
+                                    <span
+                                        class="material-symbols-outlined text-gray-500 text-4xl">table_restaurant</span>
+                                </div>
+                            </div>
+
+                            <form class="space-y-6" id="bookingForm">
+                                <div class="space-y-2">
+                                    <label class="text-xs font-semibold text-gray-400 uppercase tracking-wider ml-1"
+                                        data-i18n="booking.labels.branch">Select Branch</label>
+                                    <div class="relative">
+                                        <select
+                                            class="input-glass w-full rounded-xl px-4 pr-10 rtl:pl-10 rtl:pr-4 py-4 text-white appearance-none cursor-pointer focus:ring-0">
+                                            <option class="bg-[#1c1f27]" value="salmiya"
+                                                data-i18n="booking.branches.salmiya">Salmiya – Olympia Mall, 3rd Floor
+                                            </option>
+                                            <option class="bg-[#1c1f27]" value="kuwait_city"
+                                                data-i18n="booking.branches.kuwaitCity">Kuwait City – Hamra Tower
+                                            </option>
+                                            <option class="bg-[#1c1f27]" value="jabriya"
+                                                data-i18n="booking.branches.jabriya">Jabriya – Block 1A</option>
+                                        </select>
+                                        <div
+                                            class="absolute right-4 rtl:left-4 rtl:right-auto top-1/2 -translate-y-1/2 pointer-events-none text-gray-400">
+                                            <span class="material-symbols-outlined">expand_more</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                                    <div class="space-y-2">
+                                        <label class="text-xs font-semibold text-gray-400 uppercase tracking-wider ml-1"
+                                            data-i18n="booking.labels.date">Date</label>
+                                        <div class="relative">
+                                            <input
+                                                class="input-glass w-full rounded-xl px-4 py-3.5 text-white placeholder-gray-500 focus:ring-0 text-sm bg-transparent appearance-none"
+                                                type="date" required />
+                                        </div>
+                                    </div>
+                                    <div class="space-y-2">
+                                        <label class="text-xs font-semibold text-gray-400 uppercase tracking-wider ml-1"
+                                            data-i18n="booking.labels.time">Time</label>
+                                        <div class="relative">
+                                            <select
+                                                class="input-glass w-full rounded-xl px-4 pr-10 rtl:pl-10 rtl:pr-4 py-3.5 text-white appearance-none cursor-pointer focus:ring-0 text-sm">
+                                                <option class="bg-[#1c1f27]">7:00 PM</option>
+                                                <option class="bg-[#1c1f27]">7:30 PM</option>
+                                                <option class="bg-[#1c1f27]">8:00 PM</option>
+                                                <option class="bg-[#1c1f27]">8:30 PM</option>
+                                                <option class="bg-[#1c1f27]">9:00 PM</option>
+                                            </select>
+                                            <div
+                                                class="absolute right-3 rtl:left-3 rtl:right-auto top-1/2 -translate-y-1/2 pointer-events-none text-gray-400">
+                                                <span class="material-symbols-outlined text-sm">schedule</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="space-y-2">
+                                        <label class="text-xs font-semibold text-gray-400 uppercase tracking-wider ml-1"
+                                            data-i18n="booking.labels.guests">Guests</label>
+                                        <div class="relative">
+                                            <select
+                                                class="input-glass w-full rounded-xl px-4 pr-10 rtl:pl-10 rtl:pr-4 py-3.5 text-white appearance-none cursor-pointer focus:ring-0 text-sm">
+                                                <option class="bg-[#1c1f27]" data-i18n="booking.guests.2">2 People
+                                                </option>
+                                                <option class="bg-[#1c1f27]" data-i18n="booking.guests.3">3 People
+                                                </option>
+                                                <option class="bg-[#1c1f27]" data-i18n="booking.guests.4">4 People
+                                                </option>
+                                                <option class="bg-[#1c1f27]" data-i18n="booking.guests.5">5+ People
+                                                </option>
+                                            </select>
+                                            <div
+                                                class="absolute right-3 rtl:left-3 rtl:right-auto top-1/2 -translate-y-1/2 pointer-events-none text-gray-400">
+                                                <span class="material-symbols-outlined text-sm">group</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                    <div class="space-y-2">
+                                        <label class="text-xs font-semibold text-gray-400 uppercase tracking-wider ml-1"
+                                            data-i18n="booking.labels.name">Full Name</label>
+                                        <div class="relative">
+                                            <input
+                                                class="input-glass w-full rounded-xl px-4 pr-10 rtl:pl-10 rtl:pr-4 py-3.5 text-white placeholder-gray-500 focus:ring-0 text-sm bg-transparent appearance-none"
+                                                placeholder="Enter your name" data-i18n="booking.placeholders.name"
+                                                type="text" required />
+                                            <div
+                                                class="absolute right-3 rtl:left-3 rtl:right-auto top-1/2 -translate-y-1/2 text-gray-500 pointer-events-none">
+                                                <span class="material-symbols-outlined text-sm">person</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="space-y-2">
+                                        <label class="text-xs font-semibold text-gray-400 uppercase tracking-wider ml-1"
+                                            data-i18n="booking.labels.phone">Phone Number</label>
+                                        <div class="relative">
+                                            <input
+                                                class="input-glass w-full rounded-xl px-4 pr-10 rtl:pl-10 rtl:pr-4 py-3.5 text-white placeholder-gray-500 focus:ring-0 text-sm bg-transparent appearance-none"
+                                                placeholder="+965 ..." data-i18n="booking.placeholders.phone" type="tel"
+                                                dir="ltr" required />
+                                            <div
+                                                class="absolute right-3 rtl:left-3 rtl:right-auto top-1/2 -translate-y-1/2 text-gray-500 pointer-events-none">
+                                                <span class="material-symbols-outlined text-sm">call</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="pt-4 flex flex-col gap-4">
+                                    <button
+                                        class="w-full bg-primary hover:bg-blue-600 text-white font-bold py-4 rounded-xl shadow-[0_0_20px_rgba(18,88,226,0.4)] hover:shadow-[0_0_30px_rgba(18,88,226,0.6)] transition-all transform active:scale-[0.99] flex items-center justify-center gap-2 group/btn"
+                                        type="submit">
+                                        <span data-i18n="booking.submit">Confirm Reservation</span>
+                                        <span
+                                            class="material-symbols-outlined group-hover/btn:translate-x-1 transition-transform">arrow_forward</span>
+                                    </button>
+
+                                    <div class="relative flex py-2 items-center">
+                                        <div class="flex-grow border-t border-white/10"></div>
+                                        <span class="flex-shrink-0 mx-4 text-xs text-gray-500 uppercase tracking-widest"
+                                            data-i18n="booking.orConnect">Or connect instantly</span>
+                                        <div class="flex-grow border-t border-white/10"></div>
+                                    </div>
+
+                                    <div class="grid grid-cols-2 gap-4">
+                                        <a href="https://wa.me/96566685153"
+                                            class="flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#25D366]/10 hover:bg-[#25D366]/20 border border-[#25D366]/20 text-[#25D366] transition-all">
+                                            <svg fill="currentColor" height="20" viewBox="0 0 24 24" width="20">
+                                                <path
+                                                    d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.592 2.654-.698c1.005.572 1.903.87 3.059.869 3.179 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-6.021-5.771zm7.318 10.313c-.275-.137-1.635-.806-1.889-.899-.254-.093-.44-.14-.626.14-.187.28-.722.898-.885 1.085-.163.186-.327.21-.602.072-.275-.138-1.16-.427-2.208-1.361-.818-.73-1.369-1.631-1.532-1.91-.163-.279-.017-.43.12-.566.123-.275-.317.412-.475.138-.159.183-.266.275-.443.092-.176.046-.33-.023-.464-.069-.133-.626-1.507-.857-2.064-.226-.543-.454-.469-.626-.478-.163-.008-.349-.01-.535-.01-.186 0-.488.07-.743.344-.255.275-.973.951-.973 2.319 0 1.369.996 2.692 1.135 2.879.139.187 1.961 2.994 4.752 4.198 1.666.719 2.007.576 2.37.539.364-.037 1.169-.477 1.334-.938.165-.46.165-.855.116-.938-.049-.083-.186-.133-.461-.271z">
+                                                </path>
+                                            </svg>
+                                            <span class="text-sm font-semibold">WhatsApp</span>
+                                        </a>
+                                        <a href="tel:+96522268668"
+                                            class="flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-white transition-all">
+                                            <span class="material-symbols-outlined text-sm">call</span>
+                                            <span class="text-sm font-semibold" data-i18n="common.callNow">Call
+                                                Now</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-[#0b0e14] border-t border-white/5 py-12 md:py-16">
+            <div class="max-w-[960px] mx-auto px-6 flex flex-col gap-10">
+                <div class="flex flex-col items-center gap-4">
+                    <div class="size-10 text-primary flex items-center justify-center">
+                        <span class="material-symbols-outlined text-4xl">sailing</span>
+                    </div>
+                    <h3 class="text-white text-2xl font-bold tracking-tight uppercase">ALHABBAR</h3>
+                    <p class="text-gray-500 text-sm max-w-md text-center" data-i18n="footer.tagline">
+                        Curating the ocean's finest treasures in the heart of Kuwait City since 2024.
+                    </p>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-center gap-y-4 gap-x-8">
+                    <a class="text-gray-400 hover:text-white text-sm font-medium transition-colors" href="index.html"
+                        data-i18n="nav.home">Home</a>
+                    <a class="text-gray-400 hover:text-white text-sm font-medium transition-colors" href="about.html"
+                        data-i18n="nav.about">About Us</a>
+                    <a class="text-gray-400 hover:text-white text-sm font-medium transition-colors" href="menu.html"
+                        data-i18n="nav.menu">Menu</a>
+                    <a class="text-gray-400 hover:text-white text-sm font-medium transition-colors" href="contact.html"
+                        data-i18n="nav.contact">Contact</a>
+                </div>
+
+                <div class="flex justify-center gap-6">
+                    <a class="text-gray-400 hover:text-primary transition-colors" href="#" aria-label="Instagram">
+                        <span class="material-symbols-outlined">photo_camera</span>
+                    </a>
+                    <a class="text-gray-400 hover:text-primary transition-colors" href="#" aria-label="Email">
+                        <span class="material-symbols-outlined">alternate_email</span>
+                    </a>
+                    <a class="text-gray-400 hover:text-primary transition-colors" href="#" aria-label="Website">
+                        <span class="material-symbols-outlined">public</span>
+                    </a>
+                </div>
+
+                <div class="border-t border-white/5 pt-8 text-center">
+                    <p class="text-gray-600 text-sm" data-i18n="footer.copyright">© 2026 ALHABBAR Restaurant. All rights
+                        reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="hidden fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm"
+        id="success-modal">
+        <div
+            class="bg-[#1c1f27] border border-white/10 rounded-3xl p-8 max-w-sm w-full text-center relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-full h-1 bg-primary"></div>
+            <div
+                class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center mx-auto mb-6 text-primary">
+                <span class="material-symbols-outlined text-3xl">check_circle</span>
+            </div>
+            <h3 class="text-2xl font-bold text-white mb-2" data-i18n="booking.success.title">Booking Confirmed!</h3>
+            <p class="text-gray-400 text-sm mb-6" data-i18n="booking.success.message">We've sent the details to your
+                phone. We look forward to serving you.</p>
+            <div class="bg-white/5 rounded-xl p-4 text-left mb-6">
+                <div class="flex justify-between mb-2">
+                    <span class="text-xs text-gray-500 uppercase" data-i18n="booking.labels.date">Date</span>
+                    <span class="text-sm text-white font-medium" id="confirm-date">-</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-xs text-gray-500 uppercase" data-i18n="booking.labels.time">Time</span>
+                    <span class="text-sm text-white font-medium" id="confirm-time">-</span>
+                </div>
+            </div>
+            <button
+                class="w-full py-3 rounded-xl bg-white/5 hover:bg-white/10 text-sm font-bold transition-colors text-white"
+                id="close-modal" data-i18n="common.close">Close</button>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="assets/js/translations.js"></script>
+    <script src="assets/js/language.js" defer></script>
+    <script src="assets/js/navigation.js" defer></script>
+    <script src="assets/js/common.js" defer></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('bookingForm');
+            const modal = document.getElementById('success-modal');
+            const closeBtn = document.getElementById('close-modal');
+
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                // Get values for modal
+                const date = form.querySelector('input[type="date"]').value;
+                const time = form.querySelector('select').value; // Using second select (Time)
+
+                // Only show for demo purposes
+                // In production, simpler selector would be better
+                const selects = form.querySelectorAll('select');
+                if (selects.length >= 2) {
+                    document.getElementById('confirm-time').textContent = selects[1].value;
+                }
+                document.getElementById('confirm-date').textContent = date || new Date().toLocaleDateString();
+
+                modal.classList.remove('hidden');
+            });
+
+            closeBtn.addEventListener('click', () => {
+                modal.classList.add('hidden');
+                form.reset();
+            });
+
+            // Set min date to today
+            const dateInput = form.querySelector('input[type="date"]');
+            if (dateInput) {
+                const today = new Date().toISOString().split('T')[0];
+                dateInput.min = today;
+            }
+        });
+    </script>
+</body>
+
+</html>

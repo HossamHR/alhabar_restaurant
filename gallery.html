@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html class="dark" lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO Meta Tags -->
+    <title>Gallery - ALHABBAR Restaurant Kuwait</title>
+    <meta name="description"
+        content="View our gallery of exquisite seafood dishes, luxury dining atmosphere, and private dining rooms at ALHABBAR Restaurant in Kuwait City." />
+    <meta name="keywords"
+        content="restaurant gallery, food photography, seafood dishes, restaurant interior, private dining, Kuwait restaurant photos" />
+    <meta name="author" content="ALHABBAR Restaurant" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://alhabbar.com/gallery.html" />
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Gallery - ALHABBAR Restaurant Kuwait" />
+    <meta property="og:description"
+        content="Explore the visual journey of ALHABBAR Restaurant. Exquisite dishes and luxury atmosphere." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://alhabbar.com/gallery.html" />
+    <meta property="og:image" content="https://alhabbar.com/assets/images/gallery-og.jpg" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ar_KW" />
+    <meta property="og:site_name" content="ALHABBAR Restaurant" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Gallery - ALHABBAR Restaurant Kuwait" />
+    <meta name="twitter:description" content="Explore the visual journey of ALHABBAR Restaurant." />
+    <meta name="twitter:image" content="https://alhabbar.com/assets/images/gallery-twitter.jpg" />
+
+    <!-- Preconnect to external resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.tailwindcss.com" />
+
+    <!-- Fonts with display=swap for performance -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <!-- Tailwind Configuration -->
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1258e2",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+
+    <!-- Custom Styles -->
+    <style>
+        html.language-transitioning * {
+            transition: all 0.3s ease;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #101622;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #282e39;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #1258e2;
+        }
+
+        .glass-panel {
+            background: rgba(16, 22, 34, 0.4);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .glass-pill {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .glass-pill:hover,
+        .glass-pill.active {
+            background: rgba(18, 88, 226, 0.2);
+            border-color: #1258e2;
+            color: white;
+        }
+
+        nav a.active {
+            color: white;
+            position: relative;
+        }
+
+        nav a.active::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: #1258e2;
+        }
+
+        [data-mobile-menu] {
+            display: none;
+        }
+
+        [data-mobile-menu].open {
+            display: flex;
+        }
+
+        header.scrolled {
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ImageGallery",
+        "name": "ALHABBAR Restaurant Gallery",
+        "primaryImageOfPage": "https://alhabbar.com/assets/images/gallery-main.jpg",
+        "provider": {
+            "@type": "Restaurant",
+            "name": "ALHABBAR Restaurant"
+        }
+    }
+    </script>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark font-body text-slate-900 dark:text-white antialiased selection:bg-primary selection:text-white">
+    <!-- Skip to main content -->
+    <a href="#main-content" data-skip-to-main
+        class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-primary focus:text-white focus:rounded">
+        Skip to main content
+    </a>
+
+    <div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+        <!-- Navigation -->
+        <div class="fixed top-0 left-0 w-full z-50 px-4 py-4 md:px-10 md:py-6">
+            <header
+                class="glass-panel mx-auto max-w-[1280px] rounded-full flex items-center justify-between px-6 py-3 shadow-lg">
+                <div class="flex items-center gap-3">
+                    <a href="index.html" class="flex items-center gap-3" aria-label="ALHABBAR Restaurant Home">
+                        <div
+                            class="size-8 rounded-full bg-primary flex items-center justify-center text-white shadow-[0_0_15px_rgba(18,88,226,0.5)]">
+                            <span class="material-symbols-outlined text-[20px]">sailing</span>
+                        </div>
+                        <h2 class="font-display text-white text-xl font-bold tracking-tight">ALHABBAR</h2>
+                    </a>
+                </div>
+
+                <nav class="hidden md:flex flex-1 justify-center gap-8" aria-label="Main navigation">
+                    <a class="text-slate-300 hover:text-white text-sm font-medium transition-colors" href="index.html"
+                        data-i18n="nav.home">Home</a>
+                    <a class="text-slate-300 hover:text-white text-sm font-medium transition-colors" href="about.html"
+                        data-i18n="nav.about">About Us</a>
+                    <a class="text-slate-300 hover:text-white text-sm font-medium transition-colors" href="menu.html"
+                        data-i18n="nav.menu">Menu</a>
+                    <a class="text-slate-300 hover:text-white text-sm font-medium transition-colors" href="gallery.html"
+                        data-i18n="nav.gallery">Gallery</a>
+                    <a class="text-slate-300 hover:text-white text-sm font-medium transition-colors" href="booking.html"
+                        data-i18n="nav.booking">Reservations</a>
+                    <a class="text-slate-300 hover:text-white text-sm font-medium transition-colors" href="contact.html"
+                        data-i18n="nav.contact">Contact</a>
+                </nav>
+
+                <div class="flex items-center gap-4">
+                    <button
+                        class="glass-btn-secondary hidden sm:flex items-center justify-center rounded-full h-9 px-4 text-white text-xs font-bold tracking-wider"
+                        data-language-switcher aria-label="Switch language">
+                        EN
+                    </button>
+
+                    <button class="md:hidden text-white" data-mobile-menu-toggle aria-label="Toggle menu"
+                        aria-expanded="false">
+                        <span class="material-symbols-outlined">menu</span>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Mobile Menu -->
+            <div class="md:hidden mt-4 mx-auto max-w-[1280px]" data-mobile-menu>
+                <nav class="glass-panel rounded-2xl p-6 flex flex-col gap-4" aria-label="Mobile navigation">
+                    <a class="text-white hover:text-primary text-base font-medium transition-colors py-2"
+                        href="index.html" data-i18n="nav.home">Home</a>
+                    <a class="text-white hover:text-primary text-base font-medium transition-colors py-2"
+                        href="about.html" data-i18n="nav.about">About Us</a>
+                    <a class="text-white hover:text-primary text-base font-medium transition-colors py-2"
+                        href="menu.html" data-i18n="nav.menu">Menu</a>
+                    <a class="text-white hover:text-primary text-base font-medium transition-colors py-2"
+                        href="gallery.html" data-i18n="nav.gallery">Gallery</a>
+                    <a class="text-white hover:text-primary text-base font-medium transition-colors py-2"
+                        href="booking.html" data-i18n="nav.booking">Reservations</a>
+                    <a class="text-white hover:text-primary text-base font-medium transition-colors py-2"
+                        href="contact.html" data-i18n="nav.contact">Contact</a>
+                </nav>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <main id="main-content" class="flex-grow pt-20">
+            <!-- Hero Section -->
+            <div class="relative w-full h-[50vh] min-h-[400px] flex items-center justify-center overflow-hidden">
+                <!-- Background with Overlay -->
+                <div class="absolute inset-0 z-0">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-b from-background-dark/60 via-background-dark/40 to-background-dark z-10">
+                    </div>
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNWRYsphZ0r5Vifn8QNmknk2RIuFsTyPYbDMAG0Z34ms-Szn28JXsWbHU9zX3kWL0Jdsu8YaE87BxWSpQgeDmhcDZG8SKqikUwQjugGRTpjttOwaDmwZFlnVNm5KHAmknGTj7jiqghBzIJovFz5laWRpgsg5z_kqRg3s_NgL-eqS-N4AgXxuNoL1b6U7mQwQlzjmIdOpejCNQUeq4M3Kimp_U41hJfT7ZfRBfoR9zottOKnDIkc3nGWrYtLHMq3hNeyJi7G2jO2LI"
+                        class="w-full h-full object-cover"
+                        alt="Dark moody ocean surface with light refracting through water" loading="eager">
+                </div>
+
+                <div class="relative z-20 text-center px-4 max-w-4xl mx-auto flex flex-col items-center gap-6 mt-10">
+                    <span class="text-primary tracking-[0.2em] text-sm uppercase font-bold"
+                        data-i18n="gallery.subtitle">Kuwait City</span>
+                    <h1 class="text-4xl md:text-6xl font-bold leading-tight tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white to-white/60"
+                        data-i18n="gallery.title">
+                        THE ART OF SEAFOOD
+                    </h1>
+                    <p class="text-white/80 text-lg md:text-xl font-light max-w-2xl leading-relaxed"
+                        data-i18n="gallery.description">
+                        Immerse yourself in a visual journey of culinary excellence and deep-sea ambiance.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Filter Navigation (Sticky) -->
+            <div class="sticky top-[88px] z-40 w-full py-6 backdrop-blur-sm pointer-events-none">
+                <div class="flex justify-center pointer-events-auto">
+                    <div class="inline-flex flex-wrap gap-3 p-2 rounded-2xl glass-panel mx-4">
+                        <button
+                            class="glass-pill active h-9 px-5 rounded-xl flex items-center justify-center filter-btn"
+                            data-filter="all">
+                            <span class="text-sm font-medium" data-i18n="gallery.all">All</span>
+                        </button>
+                        <button class="glass-pill h-9 px-5 rounded-xl flex items-center justify-center filter-btn"
+                            data-filter="interior">
+                            <span class="text-white/80 text-sm font-medium" data-i18n="gallery.interior">Interior</span>
+                        </button>
+                        <button class="glass-pill h-9 px-5 rounded-xl flex items-center justify-center filter-btn"
+                            data-filter="private">
+                            <span class="text-white/80 text-sm font-medium" data-i18n="gallery.privateDining">Private
+                                Dining</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Masonry Gallery -->
+            <div class="container mx-auto px-4 md:px-10 pb-20">
+                <div class="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6">
+                    <!-- Item 1 -->
+                    <div class="break-inside-avoid group relative overflow-hidden rounded-2xl cursor-pointer gallery-item"
+                        data-category="dishes">
+                        <div
+                            class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10">
+                        </div>
+                        <img alt="Lobster thermidor on a dark plate"
+                            class="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-105"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBicIAxsGbhOq3sgno8RBrgYkJ1mw-YM7CSWDvWl2u1LCzfnySUtmby8FjRV3oaSyJ1PoZLAAFa0vHwVKjIGhL8EdfG8efBemJkXUQb0ZMKrr3LRzneqxSr2Co_UBkqh5LlZIeuLQeuycu0bbE2f_9TbDgSZoSACobEm8rPjp_lASne38vcIz4vqDWkatLJDRX2JSQpfIY6W_WOyg1z0JOhNlICJNmyyhNyEnUqmeAiyLIe5SLbqKOaUTBDvCwyK58vZQUYDOmFMFI"
+                            loading="lazy" />
+                        <div
+                            class="absolute inset-0 flex flex-col justify-end p-6 z-20 opacity-0 group-hover:opacity-100 translate-y-4 group-hover:translate-y-0 transition-all duration-500">
+                            <div class="glass-panel p-4 rounded-xl border-l-4 border-l-primary">
+                                <h3 class="text-white text-lg font-bold" data-i18n="gallery.items.lobster">Lobster
+                                    Thermidor</h3>
+                                <p class="text-white/70 text-sm mt-1" data-i18n="gallery.labels.signatureDish">Signature
+                                    Dish</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="break-inside-avoid group relative overflow-hidden rounded-2xl cursor-pointer gallery-item"
+                        data-category="events">
+                        <div
+                            class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10">
+                        </div>
+                        <img alt="Luxury blue cocktail in dim lighting"
+                            class="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-105"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXOh-keZt5n6uMIoYAD2JFW1vjHUw6PHCsmITdGRErGAhvwb5jxA-pIRfV53QoPG09c7Eydz_QNaxC9xsQbaqLZGRw5XG52xo49lMMvY3K5BuPqWprO317Hg96k-fNRt9ovus9fSSggo1Mci_fndeBc6aL922PjWdbU6KgDPyxOI42IkDKb0D3Tl-_9w-OpwdpesooQj3zx2dY_ScE8Zet-X5OBaWF_MquBm2kpmk62-Oxno-i9FgM96cL4s_fG0dzdYxVZoDNgKQ"
+                            loading="lazy" />
+                        <div
+                            class="absolute inset-0 flex flex-col justify-end p-6 z-20 opacity-0 group-hover:opacity-100 translate-y-4 group-hover:translate-y-0 transition-all duration-500">
+                            <div class="glass-panel p-4 rounded-xl border-l-4 border-l-primary">
+                                <h3 class="text-white text-lg font-bold" data-i18n="gallery.items.cocktail">Ocean Blue
+                                    Cocktail</h3>
+                                <p class="text-white/70 text-sm mt-1" data-i18n="gallery.labels.barLounge">Bar & Lounge
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="break-inside-avoid group relative overflow-hidden rounded-2xl cursor-pointer gallery-item"
+                        data-category="interior">
+                        <div
+                            class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10">
+                        </div>
+                        <img alt="Elegant restaurant interior with chandeliers"
+                            class="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-105"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIgltz-MD0AcqPJWkIhHb5RSxZ4YtfszFeZ8hwHkxhjmkmsFoi_gQ2vSedK67o71ou8cE5kKpWMZgZWdVS8RuYSjJutaT4egdOYhMq-4vqAJLWaGaCtttvvtJxX9hNbbsn03BwIfO7rCtu8nJCoHavXlG-DcunXyMI5oDE30Vf-HoMhOAkWGOoTGUM5He7u-DSd4vWM-fr8LiRoqcdY0V3FRelG4qDmpnKbL_bh2FOunEXGgHH4zk3YhvwfCAZ140zdFAtAhoAeCE"
+                            loading="lazy" />
+                        <div
+                            class="absolute inset-0 flex flex-col justify-end p-6 z-20 opacity-0 group-hover:opacity-100 translate-y-4 group-hover:translate-y-0 transition-all duration-500">
+                            <div class="glass-panel p-4 rounded-xl border-l-4 border-l-primary">
+                                <h3 class="text-white text-lg font-bold" data-i18n="gallery.items.hall">Grand Dining
+                                    Hall</h3>
+                                <p class="text-white/70 text-sm mt-1" data-i18n="gallery.labels.interior">Interior</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="break-inside-avoid group relative overflow-hidden rounded-2xl cursor-pointer gallery-item"
+                        data-category="dishes">
+                        <div
+                            class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10">
+                        </div>
+                        <img alt="Fresh oysters on ice platter"
+                            class="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-105"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAru84JvIBcJVVdKxseh-QU8-a3voSWPbKiBWtGYcUpnimu2C81mTt8F9Bx17vHvWZsQY7-qClZqA5Ai3X4H_IQglqfLOPyPa0VW2q5RxVBJ2-pHh7zTHbC9Huh8wcUduYVgCJt7MZ-pHPOJU1agXS_IH050DhzJlFA-9aGG37F7bzc8xKKmRxkUWO3x2Gkcbn7lFxrX0TfGTkxeNdVoEkzqkXVrzFywyLAAK0eUovNO8dwSodhpqe0KY_US-OQ8hpI2bjkY_YUitQ"
+                            loading="lazy" />
+                        <div
+                            class="absolute inset-0 flex flex-col justify-end p-6 z-20 opacity-0 group-hover:opacity-100 translate-y-4 group-hover:translate-y-0 transition-all duration-500">
+                            <div class="glass-panel p-4 rounded-xl border-l-4 border-l-primary">
+                                <h3 class="text-white text-lg font-bold" data-i18n="gallery.items.oysters">Fresh Oysters
+                                </h3>
+                                <p class="text-white/70 text-sm mt-1" data-i18n="gallery.labels.rawBar">Raw Bar</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 5 -->
+                    <div class="break-inside-avoid group relative overflow-hidden rounded-2xl cursor-pointer gallery-item"
+                        data-category="dishes">
+                        <div
+                            class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10">
+                        </div>
+                        <img alt="Grilled fish plated artistically"
+                            class="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-105"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKb6yUXygJfICfIwr7B2LUadNZc3ev05FQhnqew7kLHNZt9AglhaSg8SLg3xXswbFdXPoQ4-Dr8wVSYBIZGEPjWE0lquar-UhauzPnrJ5QEr5O8_pV1AWPMQBQx-gQZ71Vy0mfi6sLH5AMQJkwB6Y1UOrCri5zn_HpJO9z5O2kc4U7V6B8O7qSKf6jZhLCe_4xB9qg4AkxcPp9ti89zWbSLkA_m54HbwXTouc96QIO0GgUuJFscWOu9fI5y2ylSCfrszvEnC9lh-I"
+                            loading="lazy" />
+                        <div
+                            class="absolute inset-0 flex flex-col justify-end p-6 z-20 opacity-0 group-hover:opacity-100 translate-y-4 group-hover:translate-y-0 transition-all duration-500">
+                            <div class="glass-panel p-4 rounded-xl border-l-4 border-l-primary">
+                                <h3 class="text-white text-lg font-bold" data-i18n="gallery.items.hamour">Grilled Hamour
+                                </h3>
+                                <p class="text-white/70 text-sm mt-1" data-i18n="gallery.labels.mainCourse">Main Course
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 6 -->
+                    <div class="break-inside-avoid group relative overflow-hidden rounded-2xl cursor-pointer gallery-item"
+                        data-category="private">
+                        <div
+                            class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10">
+                        </div>
+                        <img alt="Private dining room table setting"
+                            class="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-105"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCo_v5JFyi1d-0iOCNDG_GGI6taPm0sUMs1jAZkAb6SG85s-RMnwP6wU5Eezmyxs84dAi_9ZsEZED-bGHbngFQWVFKZtB6sO2CBozjzbVNv2HY-1jpzjgtZ1zG4NAgFHS9QNe4lcETt-bgdwAAm2ahtZCmYNpa9fEddC8PbW7K6TxHZluyOONgj7ViDuMZa1Xkcw-5MleMKMCkReMqAzaZmRMZox22VagjzGDbsARVPIFSvLvnAG3U0HHR-So6DEMHXzZbZF17633o"
+                            loading="lazy" />
+                        <div
+                            class="absolute inset-0 flex flex-col justify-end p-6 z-20 opacity-0 group-hover:opacity-100 translate-y-4 group-hover:translate-y-0 transition-all duration-500">
+                            <div class="glass-panel p-4 rounded-xl border-l-4 border-l-primary">
+                                <h3 class="text-white text-lg font-bold" data-i18n="gallery.items.captainsRoom">The
+                                    Captain's Room</h3>
+                                <p class="text-white/70 text-sm mt-1" data-i18n="gallery.labels.privateDining">Private
+                                    Dining</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 7 -->
+                    <div class="break-inside-avoid group relative overflow-hidden rounded-2xl cursor-pointer gallery-item"
+                        data-category="interior">
+                        <div
+                            class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10">
+                        </div>
+                        <img alt="Chef plating food in kitchen"
+                            class="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-105"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNyILlNNRB-v1guisZJLlbOUW_xT318zR6PBr3Bg_qEd4QVr3GRALfsJW79uoRCpDGeaHFHI_8sIgtXzCOsVbwNEulmzMoUNTdsssJs2C_TMzliei-iBEEYJ4LiYs0hjSHu59_f9UZ7h75H781OboVn3GdNitxW74iYcNW8X5aZbVlKOp7dX0Rzw7507r5-gQcyKFh_3OXqJO0mVIdQuQTtNkTixB9ItTa0t4TwM4sNTN_F8MHHm6UDzjs9O93fBHWyvSzFTrhXXQ"
+                            loading="lazy" />
+                        <div
+                            class="absolute inset-0 flex flex-col justify-end p-6 z-20 opacity-0 group-hover:opacity-100 translate-y-4 group-hover:translate-y-0 transition-all duration-500">
+                            <div class="glass-panel p-4 rounded-xl border-l-4 border-l-primary">
+                                <h3 class="text-white text-lg font-bold" data-i18n="gallery.items.culinaryArt">Culinary
+                                    Art</h3>
+                                <p class="text-white/70 text-sm mt-1" data-i18n="gallery.labels.behindTheScenes">Behind
+                                    the Scenes</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 8 -->
+                    <div class="break-inside-avoid group relative overflow-hidden rounded-2xl cursor-pointer gallery-item"
+                        data-category="dishes">
+                        <div
+                            class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10">
+                        </div>
+                        <img alt="Sushi platter assortment"
+                            class="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-105"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqrxBDinEGjbigzCzWMrhr-kbmTlJsys_c_chEoPoHVQeDwJWWmho3eH1D6D4NfRPJrHM_27tg7HhaGZemromd2Aw-27wsK6gbsvnL8pKiTX8SKQ_YCVOyF1hRtBnNLbjs-QxE4rZkGhxmedblOGh-RTIErVa4S-0eAqJfmn1kFSQYK5bAKKmxuN2JEt9TdHEPwSjesuuFF5Ro33GapVnrujsaydBxVozhyYEJT_kZBrJmm0EbpVNIfebszl5YIWukmngeNTMSqZ0"
+                            loading="lazy" />
+                        <div
+                            class="absolute inset-0 flex flex-col justify-end p-6 z-20 opacity-0 group-hover:opacity-100 translate-y-4 group-hover:translate-y-0 transition-all duration-500">
+                            <div class="glass-panel p-4 rounded-xl border-l-4 border-l-primary">
+                                <h3 class="text-white text-lg font-bold" data-i18n="gallery.items.sashimi">Sashimi
+                                    Selection</h3>
+                                <p class="text-white/70 text-sm mt-1" data-i18n="gallery.labels.rawBar">Raw Bar</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom CTA Section -->
+            <div class="w-full py-20 px-4 flex justify-center bg-gradient-to-t from-black to-transparent">
+                <div class="text-center">
+                    <h2 class="text-2xl font-bold text-white mb-6" data-i18n="gallery.cta.title">Experience the Taste of
+                        the Ocean</h2>
+                    <p class="text-white/60 mb-8 max-w-lg mx-auto" data-i18n="gallery.cta.description">Join us for an
+                        unforgettable evening at Kuwait City's premier seafood destination.</p>
+                </div>
+            </div>
+        </main>
+
+        <!-- Fixed Footer/FAB -->
+        <div class="fixed bottom-6 right-6 z-50">
+            <a href="booking.html"
+                class="flex items-center justify-center gap-3 bg-primary hover:bg-blue-600 text-white rounded-full h-14 pl-6 pr-8 shadow-[0_0_20px_rgba(18,88,226,0.5)] transition-all hover:scale-105 hover:shadow-[0_0_30px_rgba(18,88,226,0.7)] group">
+                <span class="material-symbols-outlined group-hover:animate-bounce">calendar_month</span>
+                <span class="text-base font-bold tracking-wide uppercase" data-i18n="common.bookTable">Book a
+                    Table</span>
+            </a>
+        </div>
+
+        <!-- Footer -->
+        <footer class="bg-[#0b0e14] border-t border-white/5 py-12 md:py-16">
+            <div class="max-w-[960px] mx-auto px-6 flex flex-col gap-10">
+                <div class="flex flex-col items-center gap-4">
+                    <div class="size-10 text-primary flex items-center justify-center">
+                        <span class="material-symbols-outlined text-4xl">sailing</span>
+                    </div>
+                    <h3 class="text-white text-2xl font-bold tracking-tight uppercase">ALHABBAR</h3>
+                    <p class="text-gray-500 text-sm max-w-md text-center" data-i18n="footer.tagline">
+                        Curating the ocean's finest treasures in the heart of Kuwait City since 2024.
+                    </p>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-center gap-y-4 gap-x-8">
+                    <a class="text-gray-400 hover:text-white text-sm font-medium transition-colors" href="index.html"
+                        data-i18n="nav.home">Home</a>
+                    <a class="text-gray-400 hover:text-white text-sm font-medium transition-colors" href="about.html"
+                        data-i18n="nav.about">About Us</a>
+                    <a class="text-gray-400 hover:text-white text-sm font-medium transition-colors" href="menu.html"
+                        data-i18n="nav.menu">Menu</a>
+                    <a class="text-gray-400 hover:text-white text-sm font-medium transition-colors" href="contact.html"
+                        data-i18n="nav.contact">Contact</a>
+                </div>
+
+                <div class="flex justify-center gap-6">
+                    <a class="text-gray-400 hover:text-primary transition-colors" href="#" aria-label="Instagram">
+                        <span class="material-symbols-outlined">photo_camera</span>
+                    </a>
+                    <a class="text-gray-400 hover:text-primary transition-colors" href="#" aria-label="Email">
+                        <span class="material-symbols-outlined">alternate_email</span>
+                    </a>
+                    <a class="text-gray-400 hover:text-primary transition-colors" href="#" aria-label="Website">
+                        <span class="material-symbols-outlined">public</span>
+                    </a>
+                </div>
+
+                <div class="border-t border-white/5 pt-8 text-center">
+                    <p class="text-gray-600 text-sm" data-i18n="footer.copyright">© 2026 ALHABBAR Restaurant. All rights
+                        reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="assets/js/translations.js"></script>
+    <script src="assets/js/language.js" defer></script>
+    <script src="assets/js/navigation.js" defer></script>
+    <script src="assets/js/common.js" defer></script>
+
+    <!-- Gallery Filter Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Update active button state
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+
+                    const filterValue = btn.getAttribute('data-filter');
+
+                    galleryItems.forEach(item => {
+                        if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                            item.classList.remove('hidden');
+                            item.classList.add('block');
+                        } else {
+                            item.classList.add('hidden');
+                            item.classList.remove('block');
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
